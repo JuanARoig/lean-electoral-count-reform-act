@@ -1,0 +1,21 @@
+name = "electoral-count-reform-act"
+version = "0.1.0"
+license = "LicenseRef-MITNC-1.0"
+defaultTargets = ["ECRA", "ecra"]
+testDriver = "Tests"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "ECRA"
+roots = ["Procedure", "Count", "Session", "ECRA", "Replay"]
+
+[[lean_exe]]
+name = "ecra"
+root = "Main"
+
+[[lean_exe]]
+name = "Tests"
+root = "Tests"
